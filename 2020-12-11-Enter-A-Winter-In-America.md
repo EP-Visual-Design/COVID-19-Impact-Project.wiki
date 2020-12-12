@@ -1,6 +1,4 @@
-# 2020-12-11 Enter A Winter In America
-
-## Approaching 300,000 deaths from COVID-19 in the United States of North America.
+# Approaching 300,000 deaths from COVID-19 in the United States of North America.
 
 1 United States Deaths to date 2020-02-29  
 51,951 United States Deaths to date 2020-04-24  
