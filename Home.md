@@ -29,6 +29,8 @@ Californica on steady increase since inception.
 
 ![2020-12-17-trends-cal-ny-deaths-cum](media/2020-12-18-covid-trends/2020-12-17-trends-cal-ny-deaths-cum.png)
 
+---
+
 # The COVID-19-Impact-Project
 
 Grieved by the lives lost as a result of this pandemic and inspired by the need for disrupting
