@@ -1,5 +1,17 @@
 # COVID-19-Impact-Project - Trends 2020-12-18
 
+## December 28, 2020
+
+### 1,774,390 Worldwide Deaths to date 2020-12-28
+
+![](media/2020-12-28/2020-12-28-world-deaths.png)
+
+### 334,836 United States Deaths to date 2020-12-28
+
+![](media/2020-12-28/2020-12-28-usa-deaths.png)
+
+---
+
 ## In late December 2020, USA exceeds 3,000 deaths daily
 
 Significantly different state distribution compared to early days of the pandemic.
